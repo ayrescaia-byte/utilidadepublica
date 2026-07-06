@@ -1,0 +1,60 @@
+body{
+   
+    background-image:url("fundo.jpg");
+}
+h1{
+   font-family: cursive;
+   text-align: center;
+   color: #aedd2b;
+   background-color: #0a5483;
+   border-radius: 15px;
+}
+
+h2{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   font-size: 18pt;
+   margin-top: 100px;
+}
+#geral{
+    background-color: #0a5483;
+border-radius: 5px;
+box-shadow: darkgrey;
+height:300px;
+margin-inline: auto;
+width: 400px;
+gap: 10px;
+color: #aedd2b;
+text-align: center;
+align-items: center;
+}
+button{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #aedd2b;
+ margin-top: 150px;
+ gap: 10px;
+    color: #0a5483;
+    width: 100px;
+    height: 50px;
+    font-size: 14pt;
+}
+button :hover{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #aedd2b;
+ margin-top: 150px;
+ gap: 10px;
+    color: #0f6ca7;
+    width: 100px;
+    height: 50px;
+    font-size: 14pt;
+}
+select{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0f6ca7;
+    color: #aedd2b;
+    border: #aedd2b;}
